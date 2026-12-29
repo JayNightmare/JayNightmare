@@ -41,16 +41,24 @@
 
 </div>
 
-> I'm a passionate developer focused on building innovative solutions and exploring new technologies - bridging research and engineering to ship things that matter.
+> [!NOTE]
+> I am an Artificial Intelligence Software Developer. In my free time, I will mainly focus on building solutions which solve some sort of inconvenience that I or others face. I work to build a world where tools and programs are open source.
 
-- 🎓 Currently studying an **MSc in Artificial Intelligence**
-- 🔬 Aspiring **PhD student** in Computer Science Artificial Intelligence
+- 🎓 **Distinction in MSc Artificial Intelligence** and a **First Class (Hons) BSc Computer Science**
+- 🔬 _Soon to be_ **Doctorate Candidate** looking into AI Driven Telecommunication.
+    - Similar to the LSIS-AFS Competition, but a more focused sight on how AI _(Not generative AI)_ can help with NTN/TN communications in the future with 6G
 - 💻 **Researcher, Software Engineer, and Full Stack Developer**
     - Currently researching [_"Brain-Inspired Modular AI with Plastic Connectivity, Neuromodulatory Internal-State Variables, and Offline Replay-Based Consolidation"_](https://doi.org/10.13140/RG.2.2.31948.37768) 
 - 🏫 **Research Assistant**, **Academic Mentor**, and **Guest Lecturer** @ **Kingston University**
 - 🏅 **4th Place** in [LSIS-AFS CCSDS Competition](https://github.com/KURE-x-Tech/Spreading-Codes)
+    - "[...] remarkable optimization results with 10x storage efficiency improvements and 2000x performance enhancements [...]".
+    - "[...] achieved breakthrough efficiency in both storage and computational performance, demonstrating that significant optimization advances are possible [...]. Your work sets new performance benchmarks for space communication systems [...]".
     - Hosted by European Space Agency (ESA), in partnership with Goonhilly Earth Station, CCSDS, AMSAT-UK, and AMSAT-DL
-    - Results will be presented at the upcoming CCSDS meeting @ Matera, Italy during the 'Space Link Services Are' talk
+    - Results will be presented in:
+      - upcoming CCSDS meeting @ Matera, Italy during the 'Space Link Services Are' talk
+      - featured in aerospace engineering publications
+      - Potential installation in resource-constrained systems
+      - achievements highlighted in technical networks as benchmark optimization targets
 - 📫 Reach me at **[jn3.enquiries@gmail.com](mailto:jn3.enquiries@gmail.com)**
 
 <!-- ====================== TECH STACK ====================== -->
@@ -115,12 +123,7 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/JayNightmare/PrERT-CNM-v4" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/PrERT--CNM--v4-1a1b27?style=for-the-badge" alt="PrERT CNM v4" />
-  </a>
-  <a href="https://github.com/JayNightmare/FilmReel" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/FilmReel?style=for-the-badge" alt="Film Reel" />
-  </a>
+  <a href="https://github.com/JayNightmare/PrERT-CNM-v4" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/PrERT--CNM--v4-1a1b27?style=for-the-badge" alt="PrERT CNM v4" /> </a> | KU Tech Society Events | Radio Station Client Work
 </div>
 
 <!-- ====================== ORGANISATIONS ====================== -->
@@ -130,11 +133,17 @@
 
 </div>
 
+<div align="center">
+Taking a break while doing client work
+</div>
+
+<!-- 
 <p align="center">
   <a href="https://github.com/Mars-Command" target="_blank" rel="noopener">
     <img src="https://avatars.githubusercontent.com/u/339303160" width="64" title="Mars Command" alt="Mars Command">
   </a>
-</p>
+</p> 
+-->
 
 <div align="center">
 
@@ -157,6 +166,10 @@
   &nbsp;&nbsp;
   <a href="https://github.com/Nexus-Scripture" target="_blank" rel="noopener">
     <img src="https://avatars.githubusercontent.com/u/141369925" width="64" title="Nexus Scripture" alt="Nexus Scripture">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Mars-Command" target="_blank" rel="noopener">
+    <img src="https://avatars.githubusercontent.com/u/339303160" width="64" title="Mars Command" alt="Mars Command">
   </a>
 </p>
 
